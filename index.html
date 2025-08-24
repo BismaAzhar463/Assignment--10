@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PayPal Clone</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img
+        src="data:image/png;base64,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"
+        width="80" height="70">
+
+    </div>
+    <nav class="nav-links">
+      <a href="#">Personal</a>
+      <a href="#">Business</a>
+      <a href="#">Enterprise</a>
+      <a href="#">Developer</a>
+    </nav>
+    <div class="auth-buttons">
+      <a href="#">Help</a>
+      <a href="#" class="login">Log In</a>
+      <a href="#" class="signup">Sign Up</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+
+      <h1>The New PayPal app is here</h1>
+      <a href="#">Learn more about the new features</a>
+
+      <div class="hero-buttons">
+        <p>Scan the code or enter your number to get the app.</p>
+        <img src="https://www.paypalobjects.com/marketing/web/us/en/home/qr-code-us-home-hero.svg" alt="">
+        <input type="phone number" placeholder="phone number">
+        <button>send Link</button>
+        <p>By clicking Send Link you agree to receive a text message with a link to the PayPal app. Message and data
+          rates may apply.
+
+        </p>
+
+
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://www.paypalobjects.com/marketing/web/shared/qrc-sms/device-hero.png" alt="">
+
+
+    </div>
+  </section>
+  <section class="hero-text">
+    <div class="container">
+      <h4>Need to connect PayPal with your online store?</h4>
+      <a href="#">Sign up for a Business account</a>
+    </div>   
+  </section>
+  <section class="container-card">
+    <div class="card-image">
+    <img src="https://www.paypalobjects.com/marketing/web/us/home/BNPL-img.jpg" alt="PayPal Shopping">
+  </div>
+  <div class="card-text">
+    <h1>Buy now, pay later with Pay in 4</h1> 
+    <p>Want something now but the sale ends before payday? Choose Pay in 4 at checkout with millions of online stores and split the cost into 4 interest-free payments.</p>
+    <a href="#">Learn how to Pay in 4 </a>
+  </div>
+
+</section>
+  
+<section class="container-card">
+  <div class="card-text">
+    <h2>Check out with crypto</h2>
+    <h6>Access a new way to pay. Sign up for an account and spend crypto at millions of online stores with PayPal. </h6>
+    <p>Checking out with crypto is a taxable transaction. Fees and exchange rates will apply. Buying and
+                selling cryptocurrency is subject to a number of risks and PayPal does not make any recommendations.
+                Consult your tax advisor. Merchants are paid in fiat currency.</p>
+    <a href="#">Sign up</a>
+  </div>
+  <div class="card-image">
+    <img src="https://www.paypalobjects.com/marketing/web/us/home/crypto-img.jpg" alt="PayPal Shopping">
+  </div>
+</section>
+
+  <section class="container-card">
+    <div class="card-image">
+    <img src="https://www.paypalobjects.com/marketing/web/us/home/touchfree-img.jpg" alt="PayPal Shopping">
+  </div>
+  <div class="card-text">
+    <h1>Touch-free payments</h1> 
+    <p>Leave the cash and cards at home. When it comes to paying with the app, the only thing you’ll need to reach for is your phone.</p>
+    <a href="#">Learn more about PayPal QR codes</a>
+  </div>
+
+</section>
+<section class="container-card">
+  <div class="card-text">
+    <h2>Express yourself when you send money</h2>
+   
+    <p>Explore creative ways to split the bill or send money with a friendly message, colorful theme, GIFs, and more.1</p>
+    <a href="#">Send money now </a>
+  </div>
+  <div class="card-image">
+    <img src="https://www.paypalobjects.com/marketing/web/us/home/sendmoney-img.jpg" alt="PayPal Shopping">
+  </div>
+</section>
+<section class="container-card">
+    <div class="card-image">
+    <img src="https://www.paypalobjects.com/marketing/web/us/home/give-img.jpg" alt="PayPal Shopping" >
+  </div>
+  <div class="card-text">
+    <h1>Give with PayPal</h1> 
+    <p>Make a difference by supporting causes and fundraisers close to home and heart.</p>
+    <a href="#">Give through the app </a>
+  </div>
+  </section>
+
+  <section>
+    <p style="text-align: center;">1 Paying friends back, or chipping in requires that you have an account with PayPal. A recipient will need to create an account with PayPal to receive money,<br> if they don't already have one. An account with PayPal is required to send and receive money.PayPal, Inc. NMLS ID #910457</p>
+    
+  </section>
+    
+
+
+
+
+
+  <footer class="footer">
+    <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-color.svg" alt="" width="80" height="70">
+    <nav class="nav-links">
+      <a href="#">Help</a>
+      <a href="#">Contact</a>
+      <a href="#">Fees</a>
+      <a href="#">Security</a>
+      <a href="#">App</a>
+      <a href="#">Shops</a>
+      <a href="#">Enterprise</a>
+      <a href="#">Partners</a>
+    </nav>
+    <hr>
+    <nav class="nav-links">
+      <a href="#">About</a>
+      <a href="#">Newsroom</a>
+      <a href="#">Jobs</a>
+      <a href="#">Investor Relations</a>
+      <a href="#">Values in Action</a>
+      <a href="#">Public Policy</a>
+      
+    </nav>
+    <nav class="nav-links">
+     <p>© 1999–2025</p>
+      <a href="#">Accessibility</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+      <a href="#">Legal</a>
+      
+    </nav>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
